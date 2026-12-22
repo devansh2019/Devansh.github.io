@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://devansh2019.github.io/Devansh.github.io/sitemap.xml
